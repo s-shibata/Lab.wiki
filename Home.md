@@ -1,1 +1,1 @@
-Welcome to the Lab wiki!
+研究に関する調べ物や関連資料を記録
