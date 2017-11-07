@@ -10,19 +10,10 @@
 `Quaternion from;`
 
 `Quaternion to;`
-
 `float t = 0;`
-
 `public void Update()`
-
 `{`
-
-   ` if(t < 1)`
-
-     `   t += Time.deltaTime;`
-`
-    transform.rotation = Quaternion.Slerp(from, to, t);
-`
-`
-}
-`
+     `if(t < 1)`
+     `t += Time.deltaTime;`
+     `transform.rotation = Quaternion.Slerp(from, to, t);`
+'}'
