@@ -7,8 +7,7 @@
 "from"という角度から"to"という角度へ、"t"という割合だけ寄った角度を計算してくれる。ここで、"t"は0から1までの少数である。
 このサンプルでは、はじめ"from"という角度を向いていたオブジェクトが、1秒かけてゆっくりと"to"という角度を向く、という処理を行っている。
 
-`
-Quaternion from;
+``Quaternion from;`
 
 Quaternion to;
 
@@ -25,4 +24,4 @@ public void Update()
     transform.rotation = Quaternion.Slerp(from, to, t);
 
 }
-`
+``
