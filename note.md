@@ -29,13 +29,14 @@ public class CubeGenerator : MonoBehaviour {
 				float dist = Vector3.Distance(GameObject.Find ("souce").transform.position, goList[k].transform.position);
 				float x = i;
 				float y = Mathf.Sin(time+dist);
-				float z = Mathf.Cos(time+dist);
+				float z = j;
 				goList[k].transform.position = new Vector3 (x, y, z);
 				k++;
 			}
 		}
 	}
 }
+
 
 ```
 
